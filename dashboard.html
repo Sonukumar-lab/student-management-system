@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dashboard - Student List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body onload="loadStudents()">
+
+<div class="container">
+    <h2>Student Management</h2>
+
+    <div class="form-box">
+        <input type="text" id="name" placeholder="Enter Student Name">
+        <input type="text" id="rollNo" placeholder="Enter Roll No">
+        <input type="hidden" id="editingRollNo">
+        <button onclick="saveStudent()" class="btn-primary">Save</button>
+    </div>
+    <div id="notification" class="notification"></div>
+
+    <h3>All Students</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>S No</th>
+                <th>Student Name</th>
+                <th>Roll No</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="studentTableBody"></tbody>
+    </table>
+</div>
+
+</body>
+</html>

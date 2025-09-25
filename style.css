@@ -1,0 +1,256 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  margin: 0;
+  padding: 0;
+}
+
+/* Auth Pages */
+.auth-container {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 400px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.auth-form input:focus {
+  border-color: #007BFF;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: #007BFF;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+.footer-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+.footer-text a {
+  color: #007BFF;
+  text-decoration: none;
+}
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* Creative Container for Signup & Login */
+.container-new {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 420px;
+  margin: 80px auto;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Gradient Border Effect */
+.container-new::before {
+  content: "";
+  position: absolute;
+  top: -3px; left: -3px; right: -3px; bottom: -3px;
+  z-index: -1;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ff7eb3, #65d6ce, #6a11cb, #2575fc);
+  background-size: 300% 300%;
+  animation: gradientBorder 6s ease infinite;
+}
+
+/* Gradient Animation */
+@keyframes gradientBorder {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Inputs inside container-new */
+.container-new input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.container-new input:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 5px rgba(37,117,252,0.5);
+}
+
+/* Button inside container-new */
+.container-new .btn-primary {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.container-new .btn-primary:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Footer text */
+.container-new .footer-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.container-new .footer-text a {
+  color: #2575fc;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.container-new .footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* Dashboard */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+h2, h3 {
+  text-align: center;
+  color: #333;
+}
+
+/* Notification (Toast) */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #28a745;  /* default green */
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-size: 15px;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease;
+  z-index: 1000;
+}
+
+.notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.notification.error {
+  background: #dc3545; /* red for delete/error */
+}
+
+/* Form Box */
+.form-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-box input {
+  flex: 1 0 200px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form-box button {
+  padding: 10px 15px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+th {
+  background: #1458a0;
+  color: white;
+}
+
+td {
+  text-align: center;
+}
+
+/* Action Buttons */
+.btn-edit {
+  background: #28a745;
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-edit:hover {
+  background: #218838;
+}
+
+.btn-delete {
+  background: #dc3545;
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background: #c82333;
+}
